@@ -1,0 +1,1 @@
+console.log("Teaching & Learning Platform loaded.");
